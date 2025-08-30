@@ -1,0 +1,21 @@
+{
+  "navbar": {
+    "logo": "The News Island",
+    "podcast": "5,810",
+    "world": "World",
+    "business": "Business",
+    "lifestyle": "Lifestyle",
+    "language_en": "EN",
+    "language_bn": "BN"
+  },
+  "footer": {
+    "copyright": "© 2025",
+    "all_rights": "All rights reserved.",
+    "link_text": "Learn with Sumit"
+  },
+  "podcast": {
+    "listeners": "5,810"
+  },
+  "read_time": "3 min read",
+  "comments": "Comments"
+}

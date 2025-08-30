@@ -1,0 +1,6 @@
+import newsData from "@/lib/data.json";
+import { NextResponse } from "next/server";
+
+export async function GET() {
+  return NextResponse.json(newsData);
+}

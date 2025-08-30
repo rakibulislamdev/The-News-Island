@@ -1,0 +1,21 @@
+{
+  "navbar": {
+    "logo": "দ্যা নিউজ আইল্যান্ড",
+    "podcast": "৫,৮১০",
+    "world": "বিশ্ব",
+    "business": "ব্যবসা",
+    "lifestyle": "লাইফস্টাইল",
+    "language_en": "ইং",
+    "language_bn": "বাং"
+  },
+  "footer": {
+    "copyright": "© ২০২৫",
+    "all_rights": "সকল অধিকার সংরক্ষিত।",
+    "link_text": "লার্ন উইথ সুমিত"
+  },
+  "podcast": {
+    "listeners": "৫,৮১০"
+  },
+  "read_time": "৩ মিনিট",
+  "comments": "মন্তব্য"
+}
