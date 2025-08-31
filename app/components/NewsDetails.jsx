@@ -3,11 +3,13 @@ import { BookmarkIcon, ReadIcon, ShareIcon } from "@/utils/svg";
 import Image from "next/image";
 import Link from "next/link";
 import NotFound from "./NotFound";
+import { getDictionary } from "../[lang]/dictionaries";
 
-export default async function NewsDetails({ id }) {
+export default async function NewsDetails({ id, lang }) {
   const newsData = await import("@/lib/data.json");
   const newsDataDefault = newsData?.default;
   const newsDetails = newsDataDefault.find((news) => news.article_id === id);
+  const dictionary = await getDictionary(lang);
 
   if (!newsDetails) {
     return <NotFound id={id} />;
@@ -50,7 +52,10 @@ export default async function NewsDetails({ id }) {
           </button>
           <div className="flex items-center space-x-2 text-sm text-gray-600">
             <ReadIcon />
-            <span> {Math.floor(Math.random() * 5) + 1} min read</span>
+            <span>
+              {" "}
+              {Math.floor(Math.random() * 5) + 1} {dictionary.read_time}
+            </span>
           </div>
         </div>
       </article>
@@ -67,7 +72,7 @@ export default async function NewsDetails({ id }) {
           {/* Comments */}
           <div>
             <p className="text-lg font-medium mb-2">
-              {newsDetails.comments} comments
+              {newsDetails.comments} {dictionary.comments}
             </p>
             <Link
               href="#"

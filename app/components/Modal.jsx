@@ -18,8 +18,20 @@ export default function Modal({ children }) {
     router.back();
   }
 
+  function handleClickOutside(e) {
+    if (e.target === modalRef.current) {
+      modalRef.current.close();
+      onHide();
+    }
+  }
+
   return createPortal(
-    <dialog ref={modalRef} onClose={onHide}>
+    <dialog
+      ref={modalRef}
+      onClose={onHide}
+      onClick={handleClickOutside}
+      className="backdrop:bg-black/50 p-0 border-none rounded-md max-w-full"
+    >
       {children}
     </dialog>,
     document.getElementById("modal-root")

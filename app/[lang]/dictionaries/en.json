@@ -6,7 +6,7 @@
     "business": "Business",
     "lifestyle": "Lifestyle",
     "language_en": "EN",
-    "language_bn": "BN"
+    "language_bn": "বাং"
   },
   "footer": {
     "copyright": "© 2025",
@@ -16,6 +16,6 @@
   "podcast": {
     "listeners": "5,810"
   },
-  "read_time": "3 min read",
+  "read_time": "min read",
   "comments": "Comments"
 }
